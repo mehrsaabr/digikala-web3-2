@@ -1,0 +1,1279 @@
+{
+  "header": [
+    {
+      "id": 1,
+      "name": "دسته بندی کالاها",
+      "img": "./src/images/header/menu.svg ",
+      "dropdown": []
+    },
+    {
+      "id": 2,
+      "name": "شگفت انگیز ها ",
+      "img": "./src/images/header/percent.svg ",
+      "dropdown": []
+    },
+    {
+      "id": 3,
+      "name": "سوپر مارکت",
+      "img": "./src/images/header/supermarket.svg ",
+      "dropdown": []
+    },
+    {
+      "id": 4,
+      "name": "طلای دیجیتال",
+      "img": "./src/images/header/gold.svg ",
+      "dropdown": []
+    },
+    {
+      "id": 5,
+      "name": "پرفروش ترین ها",
+      "img": "./src/images/header/bestsells.svg ",
+      "dropdown": []
+    },
+    {
+      "id": 6,
+      "name": "سوالی دارید؟",
+      "img": "./src/images/header/qustion.svg ",
+      "dropdown": []
+    },
+    {
+      "id": 7,
+      "name": "در دیجیکالا بفروشید!",
+      "img": "./src/images/header/seller.svg ",
+      "dropdown": []
+    }
+  ],
+
+  "Right": [
+    {
+      "id": 1,
+      "name": "شهر خود را انتخاب کنید",
+      "img": "./src/images/header/location.svg ",
+      "dropdown": []
+    }
+  ],
+  "Story": [
+    {
+      "id": 1,
+      "image": "./src/images/story/image-1.jpg",
+      "alt": "image-1",
+      "title": "کاربردی ترین های فیلیپس"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/story/image-2.jpg",
+      "alt": "image-2",
+      "title": "مشاوره خرید موبایل و کالا الکترونیک"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/story/image-3.jpg",
+      "alt": "image-3",
+      "title": "احیا کننده های لباس پرسیل"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/story/image-4.jpg",
+      "alt": "image-4",
+      "title": "یه عروسی رو راه میندازه"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/story/image-5.jpg",
+      "alt": "image-5",
+      "title": "دوز سوپر"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/story/image-6.jpg",
+      "alt": "image-6",
+      "title": "پنرول؛کوچک اما حرفه ایی"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/story/image-7.jpg",
+      "alt": "image-7",
+      "title": "پاکشوما با فن خشک کن"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/story/image-8.jpg",
+      "alt": "image-8",
+      "title": "کیبورد میلیمتری!"
+    },
+    {
+      "id": 9,
+      "image": "./src/images/story/image-9.jpg",
+      "alt": "image-9",
+      "title": "تمرین تلپاتی"
+    },
+    {
+      "id": 10,
+      "image": "./src/images/story/image-10.jpg",
+      "alt": "image-10",
+      "title": "تولید محتوا به سبک جدید"
+    },
+    {
+      "id": 11,
+      "image": "./src/images/story/image-11.jpg",
+      "alt": "image-11",
+      "title": "مسترجک ویژه"
+    },
+    {
+      "id": 12,
+      "image": "./src/images/story/image-12.jpg",
+      "alt": "image-12",
+      "title": " تو طبیعت قهوه میچسبه"
+    },
+    {
+      "id": 13,
+      "image": "./src/images/story/image-13.jpg",
+      "alt": "image-13",
+      "title": "شیر سماور"
+    },
+    {
+      "id": 14,
+      "image": "./src/images/story/image-14.jpg",
+      "alt": "image-14",
+      "title": "پیچ گوشتی ساعتی پرووان"
+    },
+    {
+      "id": 15,
+      "image": "./src/images/story/image-15.jpg",
+      "alt": "image-15",
+      "title": "نام‌پد پاستلی ❕"
+    },
+    {
+      "id": 16,
+      "image": "./src/images/story/image-16.jpg",
+      "alt": "image-16",
+      "title": "ترفند تماس سامسونگ"
+    },
+    {
+      "id": 17,
+      "image": "./src/images/story/image-17.jpg",
+      "alt": "image-17",
+      "title": "Galaxy Buds CORE"
+    },
+    {
+      "id": 18,
+      "image": "./src/images/story/image-18.jpg",
+      "alt": "image-18",
+      "title": "بانکه 6 عددی درب چوبی"
+    },
+    {
+      "id": 19,
+      "image": "./src/images/story/image-19.jpg",
+      "alt": "image-19",
+      "title": "خوشبو به سبک کوکمی"
+    },
+    {
+      "id": 20,
+      "image": "./src/images/story/image-20.jpg",
+      "alt": "image-20",
+      "title": "هندزفری QCY Melobuds Pro 🤨"
+    },
+    {
+      "id": 21,
+      "image": "./src/images/story/image-21.jpg",
+      "alt": "image-21",
+      "title": "با نوربالا درب باز میشه"
+    },
+    {
+      "id": 22,
+      "image": "./src/images/story/image-22.jpg",
+      "alt": "image-22",
+      "title": "چرخ و فلک گربه دیدی؟"
+    }
+  ],
+  "Slider": [
+    {
+      "id": 1,
+      "image": "./src/images/slider/image-1.webp",
+      "alt": "image-1"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/slider/image-2.webp",
+      "alt": "image-2"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/slider/image-3.jfif",
+      "alt": "image-3"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/slider/image-4.jfif",
+      "alt": "image-4"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/slider/image-5.jfif",
+      "alt": "image-5"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/slider/image-6.jfif",
+      "alt": "image-6"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/slider/image-7.jfif",
+      "alt": "image-7"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/slider/image-10.png",
+      "alt": "image-8"
+    }
+  ],
+  "Category": [
+    {
+      "id": 1,
+      "image": "./src/images/category/image-1.jfif",
+      "title": "سوپر مارکت",
+      "alt": "image-1"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/category/image-2.jfif",
+      "title": "ایفون 17 ببر",
+      "alt": "image-2"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/category/image-3.jfif",
+      "title": "طلای دیجیتال بدون کارمزد",
+      "alt": "image-3"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/category/image-4.jfif",
+      "title": "دریافت اعتبار",
+      "alt": "image-4"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/category/image-5.jfif",
+      "title": "خرید Fifa26",
+      "alt": "image-5"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/category/image-6.jfif",
+      "title": "بازگشت به مدرسه",
+      "alt": "image-6"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/category/image-7.jfif",
+      "title": "اشتراک پلاس",
+      "alt": "image-7"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/category/image-8.jfif",
+      "title": "سکه و طلاتو بفروش",
+      "alt": "image-8"
+    },
+    {
+      "id": 9,
+      "image": "./src/images/category/image-9.jfif",
+      "title": "مهربانی",
+      "alt": "image-9"
+    },
+    {
+      "id": 10,
+      "image": "./src/images/category/more.svg",
+      "title": "بیشتر",
+      "alt": "image-10"
+    }
+  ],
+  "Hotsliderright": [
+    {
+      "id": 1,
+      "image1": "./src/images/hotslider/incredibel.svg",
+      "image2": "./src/images/hotslider/smile-percent.svg",
+      "title": "مشاهده همه",
+      "image3": "./src/images/hotslider/left-arrow.svg"
+    }
+  ],
+  "Hotsliderleft": [
+    {
+      "id": 1,
+      "image1": "./src/images/hotslider/image-1.png",
+      "title": "   گوشی موبایل هانوفر مدل 150 2024 دو سیم کارت ظرفیت 32و رم 24 مگابایت",
+      "percent": "7%",
+      "realprice": "1,399,000",
+      "discountprice": "1,499,000"
+    },
+    {
+      "id": 2,
+      "image1": "./src/images/hotslider/image-2.png",
+      "title": "گوشی موبایل موتورولا مدل Edge 50 دو سیم کارت ظرفیت 512 گیگابایت و رم 12 گیگابایت - به همراه هدیه هدفون بلوتوثی موتورولا مدل Moto Buds",
+      "percent": "3%",
+      "realprice": "38,889,000",
+      "discountprice": "39,999,000"
+    },
+    {
+      "id": 3,
+      "image1": "./src/images/hotslider/image-3.png",
+      "title": "گوشی موبایل موتورولا مدل Edge 50 Fusion دو سیم کارت ظرفیت 512 گیگابایت و رم 12 گیگابایت",
+      "percent": "3%",
+      "realprice": "31,444,000",
+      "discountprice": "23,290,000"
+    },
+    {
+      "id": 4,
+      "image1": "./src/images/hotslider/image-4.png",
+      "title": " گوشی موبایل سامسونگ مدل Galaxy A16 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 4 گیگابایت - ویتنام",
+      "percent": "5%",
+      "realprice": "14,174,000",
+      "discountprice": "16,499,000"
+    },
+    {
+      "id": 5,
+      "image1": "./src/images/hotslider/image-5.png",
+      "title": " هدفون بلوتوثی مدل EARPHONE GT40",
+      "percent": "44%",
+      "realprice": "590,000",
+      "discountprice": "1,050,000"
+    },
+    {
+      "id": 6,
+      "image1": "./src/images/hotslider/image-6.png",
+      "title": " هدست بی سیم بیسوس مدل Bass 35 Max",
+      "percent": "42%",
+      "realprice": "1,864,000",
+      "discountprice": "3,208,000"
+    },
+    {
+      "id": 7,
+      "image1": "./src/images/hotslider/image-7.png",
+      "title": "هندزفری لیتو مدل LE-13",
+      "percent": "32%",
+      "realprice": "99,000",
+      "discountprice": "145,000"
+    },
+    {
+      "id": 8,
+      "image1": "./src/images/hotslider/image-8.png",
+      "title": " هدفون بلوتوثی شیائومی مدل Redmi Buds 6 Pro",
+      "percent": "19%",
+      "realprice": "6,349,000",
+      "discountprice": "7,855,000"
+    },
+    {
+      "id": 9,
+      "image1": "./src/images/hotslider/image-9.png",
+      "title": "لپ تاپ 16 اینچی لنوو مدل Legion Pro 5 16IRX9-i7 14650HX-16GB DDR5-1TB SSD-RTX4060-QHD 240Hz",
+      "percent": "6%",
+      "realprice": "147,299,000",
+      "discountprice": "157,494,000"
+    },
+    {
+      "id": 10,
+      "image1": "./src/images/hotslider/image-10.png",
+      "title": "لپ تاپ 16 اینچی ایسر مدل Aspire Lite AL16-52P-52JZ-i5 1334U-16GB DDR5-512GB SSD-IPS - کاستوم شده",
+      "percent": "6%",
+      "realprice": "45,899,000",
+      "discountprice": "48,860,000"
+    },
+    {
+      "id": 11,
+      "image1": "./src/images/hotslider/image-11.png",
+      "title": "لپ تاپ 15.6 اینچی ام اس آی مدل Cyborg 15 A13UCX-i5 13420H-16GB DDR5 4800MHz-512GB SSD-RTX2050 4GB-FHD 144Hz",
+      "percent": "5%",
+      "realprice": "62,499,000",
+      "discountprice": "65,925,000"
+    },
+    {
+      "id": 12,
+      "image1": "./src/images/hotslider/image-12.png",
+      "title": "لپ تاپ 16 اینچی ایسوس مدل ROG Strix G16 G614JI-N3263-i7 13650HX-16GB DDR5-512GB SSD-RTX4070 8GB-FHD 165Hz",
+      "percent": "3%",
+      "realprice": "169,900,000",
+      "discountprice": "175,499,000"
+    }
+  ],
+  "Photo1": [
+    {
+      "id": 1,
+      "image": "./src/images/photo1/image-1.png",
+      "alt": "image-1"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/photo1/image-2.png",
+      "alt": "image-2"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/photo1/image-3.png",
+      "alt": "image-3"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/photo1/image-4.png",
+      "alt": "image-4"
+    }
+  ],
+  "Supermarketright": [
+    {
+      "id": 1,
+      "image": "./src/images/supermarket/image-1.png",
+      "svg": "./src/images/supermarket/supermarket.svg",
+      "title": " تا 50% تخفیف"
+    }
+  ],
+  "Supermarketleft": [
+    {
+      "id": 1,
+      "image": "./src/images/supermarket/image-2.png",
+      "title": "40%"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/supermarket/image-3.png",
+      "title": "49%"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/supermarket/image-4.png",
+      "title": "42%"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/supermarket/image-5.png",
+      "title": "45%"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/supermarket/image-6.png",
+      "title": "41%"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/supermarket/image-7.png",
+      "title": "40%"
+    }
+  ],
+  "Photo2": [
+    {
+      "id": 1,
+      "image": "./src/images/photo1/image-5.png",
+      "alt": "image-5"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/photo1/image-6.png",
+      "alt": "image-6"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/photo1/image-7.png",
+      "alt": "image-7"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/photo1/image-8.png",
+      "alt": "image-8"
+    }
+  ],
+  "Dastebandi": [
+    {
+      "id": 1,
+      "image1": "./src/images/dastebandi/image-1.png",
+      "title1": "موبایل",
+      "image2": "./src/images/dastebandi/image-2.png",
+      "title2": "طلا و نقره"
+    },
+    {
+      "id": 2,
+      "image1": "./src/images/dastebandi/image-3.png",
+      "title1": "لوازم تحریر",
+      "image2": "./src/images/dastebandi/image-4.png",
+      "title2": "تجهیزات پزشکی و سلامت"
+    },
+    {
+      "id": 3,
+      "image1": "./src/images/dastebandi/image-5.png",
+      "title1": "لپ تاپ",
+      "image2": "./src/images/dastebandi/image-6.png",
+      "title2": "کتاب و هنر"
+    },
+    {
+      "id": 4,
+      "image1": "./src/images/dastebandi/image-7.png",
+      "title1": "کالای دیجیتال",
+      "image2": "./src/images/dastebandi/image-8.png",
+      "title2": "ورزش و سفر"
+    },
+    {
+      "id": 5,
+      "image1": "./src/images/dastebandi/image-9.png",
+      "title1": "خانه و آشپزخانه",
+      "image2": "./src/images/dastebandi/image-10.png",
+      "title2": "کارت هدیه و گیفت کارت"
+    },
+    {
+      "id": 6,
+      "image1": "./src/images/dastebandi/image-11.png",
+      "title1": "لوازم خانگی برقی",
+      "image2": "./src/images/dastebandi/image-12.png",
+      "title2": "سوپر مارکت آنلاین"
+    },
+    {
+      "id": 7,
+      "image1": "./src/images/dastebandi/image-13.png",
+      "title1": "آرایشی بهداشتی",
+      "image2": "./src/images/dastebandi/image-14.png",
+      "title2": "اسباب بازی، کودک و نوزاد"
+    },
+    {
+      "id": 8,
+      "image1": "./src/images/dastebandi/image-15.png",
+      "title1": "مد و پوشاک",
+      "image2": "./src/images/dastebandi/image-16.png",
+      "title2": "محصولات بومی و محلی"
+    },
+    {
+      "id": 9,
+      "image1": "./src/images/dastebandi/image-17.png",
+      "title1": "خودرو و موتورسیکلت",
+      "image2": "./src/images/dastebandi/image-18.png",
+      "title2": "پت شاپ"
+    }
+  ],
+  "Photo3": [
+    {
+      "id": 1,
+      "image": "./src/images/photo2/image-1.png",
+      "alt": "image-1"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/photo2/image-2.png",
+      "alt": "image-2"
+    }
+  ],
+  "Brands": [
+    {
+      "id": 1,
+      "image": "./src/images/brands/image-1.png"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/brands/image-2.png"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/brands/image-3.png"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/brands/image-4.png"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/brands/image-5.png"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/brands/image-6.jpg"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/brands/image-7.jpg"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/brands/image-8.png"
+    },
+    {
+      "id": 9,
+      "image": "./src/images/brands/image-9.png"
+    },
+    {
+      "id": 10,
+      "image": "./src/images/brands/image-10.png"
+    },
+    {
+      "id": 11,
+      "image": "./src/images/brands/image-11.png"
+    },
+    {
+      "id": 12,
+      "image": "./src/images/brands/image-12.png"
+    },
+    {
+      "id": 13,
+      "image": "./src/images/brands/image-13.png"
+    },
+    {
+      "id": 14,
+      "image": "./src/images/brands/image-14.png"
+    },
+    {
+      "id": 15,
+      "image": "./src/images/brands/image-15.png"
+    },
+    {
+      "id": 16,
+      "image": "./src/images/brands/image-16.png"
+    },
+    {
+      "id": 17,
+      "image": "./src/images/brands/image-17.png"
+    },
+    {
+      "id": 18,
+      "image": "./src/images/brands/image-18.jpg"
+    },
+    {
+      "id": 19,
+      "image": "./src/images/brands/image-19.jpg"
+    },
+    {
+      "id": 20,
+      "image": "./src/images/brands/image-20.png"
+    }
+  ],
+  "Photo4": [
+    {
+      "id": 1,
+      "image": "./src/images/photo3/image-1.png",
+      "alt": "image-1"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/photo3/image-2.png",
+      "alt": "image-2"
+    }
+  ],
+  "Favorite": [
+    {
+      "id": 1,
+      "title1": "کیف و کاور گوشی",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite/image-1.png",
+      "image2": "./src/images/favorite/image-2.png",
+      "image3": "./src/images/favorite/image-3.png",
+      "image4": "./src/images/favorite/image-4.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    },
+    {
+      "id": 2,
+      "title1": "گوشی موبایل",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite/image-5.png",
+      "image2": "./src/images/favorite/image-6.png",
+      "image3": "./src/images/favorite/image-7.png",
+      "image4": "./src/images/favorite/image-8.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    },
+    {
+      "id": 3,
+      "title1": "هدفون، هدست و هندزفری",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite/image-9.png",
+      "image2": "./src/images/favorite/image-10.png",
+      "image3": "./src/images/favorite/image-11.png",
+      "image4": "./src/images/favorite/image-12.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    },
+    {
+      "id": 4,
+      "title1": "جوراب مردانه",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite/image-13.png",
+      "image2": "./src/images/favorite/image-14.png",
+      "image3": "./src/images/favorite/image-15.png",
+      "image4": "./src/images/favorite/image-16.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    }
+  ],
+  "Bestsells": [
+    {
+      "id": 1,
+      "image1": "./src/images/bestsells/image-1.png",
+      "image2": "./src/images/bestsells/image-2.png",
+      "image3": "./src/images/bestsells/image-3.png",
+      "title1": "دوغ گازدار آبعلی - 1000 میلی لیتر",
+      "title2": "پودر ژله دراژه - 100 گرم بسته 6 عددی ",
+      "title3": "دوغ گازدار هراز - 1000 میلی لیتر",
+      "number1": "1",
+      "number2": "2",
+      "number3": "3"
+    },
+    {
+      "id": 2,
+      "image1": "./src/images/bestsells/image-4.png",
+      "image2": "./src/images/bestsells/image-5.png",
+      "image3": "./src/images/bestsells/image-6.png",
+      "title1": "کره کاله - 50 گرم ",
+      "title2": "کنسرو ماهی تن در روغن گالکسی",
+      "title3": "شیر پرچرب هراز - 200 میلی لیتر ",
+      "number1": "4",
+      "number2": "5",
+      "number3": "6"
+    },
+    {
+      "id": 3,
+      "image1": "./src/images/bestsells/image-7.png",
+      "image2": "./src/images/bestsells/image-8.png",
+      "image3": "./src/images/bestsells/image-9.png",
+      "title1": "پنیر سفید ایرانی پگاه - 400 گرم",
+      "title2": "پودر دستی سافتلن مقدار 500 گرم ",
+      "title3": "رب گوجه فرنگی روژین مقدار 800 گرم ",
+      "number1": "7",
+      "number2": "8",
+      "number3": "9"
+    },
+    {
+      "id": 4,
+      "image1": "./src/images/bestsells/image-10.png",
+      "image2": "./src/images/bestsells/image-11.png",
+      "image3": "./src/images/bestsells/image-12.png",
+      "title1": "قرص جوشان منیزیم و B6 ",
+      "title2": "قرص جوشان بسته 20 عددی ",
+      "title3": "نوشیدنی هلو رانی بسته 6 عددی",
+      "number1": "10",
+      "number2": "11",
+      "number3": "12"
+    },
+    {
+      "id": 5,
+      "image1": "./src/images/bestsells/image-13.png",
+      "image2": "./src/images/bestsells/image-14.png",
+      "image3": "./src/images/bestsells/image-15.png",
+      "title1": " مولتی ویتامین بسته 30 عددی",
+      "title2": "ویال خوراکی پرتقال بسته 6 عددی",
+      "title3": "آب معدنی واتا - بسته 6 عددی",
+      "number1": "13",
+      "number2": "14",
+      "number3": "15"
+    },
+    {
+      "id": 6,
+      "image1": "./src/images/bestsells/image-16.png",
+      "image2": "./src/images/bestsells/image-17.png",
+      "image3": "./src/images/bestsells/image-18.png",
+      "title1": "شامپو ویتامین مو چرب گلرنگ ",
+      "title2": "خامه هراز - 200 میلی لیتر ",
+      "title3": "شکر سفید الماس دانه - 1 کیلوگرم",
+      "number1": "16",
+      "number2": "17",
+      "number3": "18"
+    }
+  ],
+  "Favorite2": [
+    {
+      "id": 1,
+      "title1": "ساعت عقربه ای مردانه",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite2/image-1.png",
+      "image2": "./src/images/favorite2/image-2.png",
+      "image3": "./src/images/favorite2/image-3.png",
+      "image4": "./src/images/favorite2/image-4.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    },
+    {
+      "id": 2,
+      "title1": "ساعت هوشمند",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite2/image-5.png",
+      "image2": "./src/images/favorite2/image-6.png",
+      "image3": "./src/images/favorite2/image-7.png",
+      "image4": "./src/images/favorite2/image-8.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    },
+    {
+      "id": 3,
+      "title1": "دریل",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite2/image-9.png",
+      "image2": "./src/images/favorite2/image-10.png",
+      "image3": "./src/images/favorite2/image-11.png",
+      "image4": "./src/images/favorite2/image-12.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    },
+    {
+      "id": 4,
+      "title1": "لپ تاپ و الترابوک",
+      "title2": "بر اساس سلیقه شما",
+      "image1": "./src/images/favorite2/image-13.png",
+      "image2": "./src/images/favorite2/image-14.png",
+      "image3": "./src/images/favorite2/image-15.png",
+      "image4": "./src/images/favorite2/image-16.png",
+      "text": "مشاهده همه",
+      "svg": "./src/images/favorite/left-arrow.svg"
+    }
+  ],
+  "Montakhab": [
+    {
+      "id": 1,
+      "image1": "./src/images/montakhab/image-1.png",
+      "percent": "۷٪",
+      "realprice": "۲,۰۳۵,۰۰۰",
+      "discountprice": "۲,۱۸۸,۰۰۰"
+    },
+    {
+      "id": 2,
+      "image1": "./src/images/montakhab/image-2.png",
+      "percent": "۲۱٪",
+      "realprice": "۱,۳۴۰,۰۰۰",
+      "discountprice": "۱,۶۹۹,۰۰۰"
+    },
+    {
+      "id": 3,
+      "image1": "./src/images/montakhab/image-3.png",
+      "percent": "۱۱٪",
+      "realprice": "۲,۱۶۵,۰۰۰",
+      "discountprice": "۲,۴۳۹,۰۰۰"
+    },
+    {
+      "id": 4,
+      "image1": "./src/images/montakhab/image-4.png",
+      "realprice": "۱,۴۶۵,۰۰۰",
+      "percent": "۱۲٪",
+      "discountprice": "۱,۶۹۹,۰۰۰"
+    },
+    {
+      "id": 5,
+      "image1": "./src/images/montakhab/image-5.png",
+      "percent": "۸۹٪",
+      "realprice": "۲,۷۵۰,۰۰۰",
+      "discountprice": "۲۵,۰۰۰,۰۰۰"
+    },
+    {
+      "id": 6,
+      "image1": "./src/images/montakhab/image-6.png",
+      "percent": "۸۹٪",
+      "realprice": "۲,۷۵۰,۰۰۰",
+      "discountprice": "۲۵,۰۰۰,۰۰۰"
+    }
+  ],
+  "Montakhab2": [
+    {
+      "id": 7,
+      "image1": "./src/images/montakhab/image-7.png",
+      "percent": "۸۵٪",
+      "realprice": "۲۱۷,۵۰۰",
+      "discountprice": "۱,۴۵۰,۰۰۰"
+    },
+    {
+      "id": 8,
+      "image1": "./src/images/montakhab/image-8.png",
+      "percent": "۸۵٪",
+      "realprice": "۲۱۷,۵۰۰",
+      "discountprice": "۱,۴۵۰,۰۰۰"
+    },
+    {
+      "id": 9,
+      "image1": "./src/images/montakhab/image-9.png",
+      "percent": "۸۵٪",
+      "realprice": "۱۹۹,۰۰۰",
+      "discountprice": "۱,۳۶۰,۰۰۰"
+    },
+    {
+      "id": 10,
+      "image1": "./src/images/montakhab/image-10.png",
+      "percent": "۸۵٪",
+      "realprice": "۱۹۹,۰۰۰",
+      "discountprice": "۱,۳۶۰,۰۰۰"
+    },
+    {
+      "id": 11,
+      "image1": "./src/images/montakhab/image-11.png",
+      "percent": "۸۵٪",
+      "realprice": "۱۹۹,۰۰۰",
+      "discountprice": "۱,۳۶۰,۰۰۰"
+    },
+    {
+      "id": 12,
+      "image1": "./src/images/montakhab/image-12.png",
+      "percent": "۸۳٪",
+      "realprice": "۳۴۷,۰۰۰",
+      "discountprice": "۱,۹۹۰,۰۰۰"
+    }
+  ],
+  "Montakhab3": [
+    {
+      "id": 13,
+      "image1": "./src/images/montakhab/image-13.png",
+      "percent": "۸۳٪",
+      "realprice": "۱۱۹,۹۹۰",
+      "discountprice": "۷۰۰,۰۰۰"
+    },
+    {
+      "id": 14,
+      "image1": "./src/images/montakhab/image-14.png",
+      "percent": "۶۴٪",
+      "realprice": "۴۲۹,۰۰۰",
+      "discountprice": "۱,۱۸۹,۰۰۰"
+    },
+    {
+      "id": 15,
+      "image1": "./src/images/montakhab/image-15.png",
+      "percent": "۶۴٪",
+      "realprice": "۴۲۹,۰۰۰",
+      "discountprice": "۱,۱۸۹,۰۰۰"
+    },
+    {
+      "id": 16,
+      "image1": "./src/images/montakhab/image-16.png",
+      "percent": "۵۰٪",
+      "realprice": "۲,۴۳۹,۰۰۰",
+      "discountprice": "۴,۸۷۸,۰۰۰"
+    },
+    {
+      "id": 17,
+      "image1": "./src/images/montakhab/image-17.png",
+      "percent": "۵۰٪",
+      "realprice": "۲,۴۳۹,۰۰۰",
+      "discountprice": "۴,۸۷۸,۰۰۰"
+    },
+    {
+      "id": 18,
+      "image1": "./src/images/montakhab/image-18.png",
+      "percent": "۶۰ ٪",
+      "realprice": "۵۹۹,۰۰۰",
+      "discountprice": "۱,۵۰۰,۰۰۰"
+    }
+  ],
+  "Recenthot": [
+    {
+      "id": 1,
+      "image1": "./src/images/recenthots/image-1.png",
+      "image2": "./src/images/recenthots/image-2.png",
+      "image3": "./src/images/recenthots/image-3.png",
+      "title1": "سکه ی طلا پارسیان",
+      "title2": "دریل برقی",
+      "title3": "ست خلاقیت 75 تکه آریا مدل 6035",
+      "number1": "1",
+      "number2": "2",
+      "number3": "3"
+    },
+    {
+      "id": 2,
+      "image1": "./src/images/recenthots/image-4.png",
+      "image2": "./src/images/recenthots/image-5.png",
+      "image3": "./src/images/recenthots/image-6.png",
+      "title1": "لپ تاپ 15 اینچی اچ پی",
+      "title2": "اسپیکر بلوتوثی قابل حمل هیسکا",
+      "title3": "پاوربانک ایکس انرژی ظرفیت 10000",
+      "number1": "4",
+      "number2": "5",
+      "number3": "6"
+    },
+    {
+      "id": 3,
+      "image1": "./src/images/recenthots/image-7.png",
+      "image2": "./src/images/recenthots/image-8.png",
+      "image3": "./src/images/recenthots/image-9.png",
+      "title1": "قرص پرتقالی جوشان",
+      "title2": "پودر دستی سافتلن مقدار 500 گرم ",
+      "title3": "رب گوجه فرنگی روژین مقدار 800 گرم ",
+      "number1": "7",
+      "number2": "8",
+      "number3": "9"
+    },
+    {
+      "id": 4,
+      "image1": "./src/images/recenthots/image-10.png",
+      "image2": "./src/images/recenthots/image-11.png",
+      "image3": "./src/images/recenthots/image-12.png",
+      "title1": "قرص جوشان منیزیم و B6 ",
+      "title2": "قرص جوشان بسته 20 عددی ",
+      "title3": "ساعت بند فلزی مردانه",
+      "number1": "10",
+      "number2": "11",
+      "number3": "12"
+    },
+    {
+      "id": 5,
+      "image1": "./src/images/recenthots/image-13.png",
+      "image2": "./src/images/recenthots/image-14.png",
+      "image3": "./src/images/recenthots/image-15.png",
+      "title1": "شارژر فندکی ماشین",
+      "title2": "لباس نوزادی مدل سرهمی",
+      "title3": "قیچی فلزی حرفه ای ",
+      "number1": "13",
+      "number2": "14",
+      "number3": "15"
+    },
+    {
+      "id": 6,
+      "image1": "./src/images/recenthots/image-16.png",
+      "image2": "./src/images/recenthots/image-17.png",
+      "image3": "./src/images/recenthots/image-18.png",
+      "title1": "سرویس 32 پارچه پذیرایی",
+      "title2": "ست سینی و نلعبکی طرح قدیمی",
+      "title3": "لوستر طرح ماه",
+      "number1": "16",
+      "number2": "17",
+      "number3": "18"
+    }
+  ],
+  "Magezine": [
+    {
+      "id": 1,
+      "image": "./src/images/magezine/image-1.png",
+      "title": "بهترین پلوپز پارس خزر؛ راهنمای خرید و معرفی مدل‌های پرفروش"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/magezine/image-2.png",
+      "title": "دایان کیتون، ستاره‌ی آنی هال و پدرخوانده، در ۷۹ سالگی درگذشت"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/magezine/image-3.png",
+      "title": "آشنایی با هواپیمای جنگنده اف ۳۵؛ پیروز میدان نبرد در لبه‌ فناوری"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/magezine/image-4.png",
+      "title": "بهترین روغن برای خشکی لب؛ راهنمای انتخاب برای لب‌های نرم و شاداب"
+    }
+  ],
+  "Topfooter": [
+    {
+      "id": 1,
+      "image1": "./src/images/header/digikala.svg",
+      "title": " بازگشت به بالا",
+      "svg": "./src/images/footer/top.svg"
+    }
+  ],
+  "Centerfooter": [
+    {
+      "id": 1,
+      "title1": "تلفن پشتیبانی ۶۱۹۳۰۰۰۰ - ۰۲۱",
+      "title2": "۰۲۱-۹۱۰۰۰۱۰۰",
+      "title3": "۷ روز هفته، ۲۴ ساعته پاسخگوی شما هستیم"
+    }
+  ],
+  "Imagefooter": [
+    {
+      "id": 1,
+      "image": "./src/images/footer/digikala.svg",
+      "title": "اﻣﮑﺎن ﺗﺤﻮﯾﻞ اﮐﺴﭙﺮس"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/footer/digikala2.svg",
+      "title": "امکان پرداخت در محل"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/footer/digikala3.svg",
+      "title": "۷ روز ﻫﻔﺘﻪ، ۲۴ ﺳﺎﻋﺘﻪ"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/footer/digikala4.svg",
+      "title": "هفت روز ضمانت بازگشت کالا"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/footer/digikala5.svg",
+      "title": "ﺿﻤﺎﻧﺖ اﺻﻞ ﺑﻮدن ﮐﺎﻟﺎ"
+    }
+  ],
+  "Withdigikala": [
+    {
+      "id": 1,
+      "title": "اتاق خبر دیجی‌کالا"
+    },
+    {
+      "id": 2,
+      "title": "فروش در دیجی‌کالا"
+    },
+    {
+      "id": 3,
+      "title": "فرصت‌های شغلی"
+    },
+    {
+      "id": 4,
+      "title": "گزارش تخلف در دیجی‌کالا"
+    },
+    {
+      "id": 5,
+      "title": "تماس با دیجی‌کالا"
+    },
+    {
+      "id": 6,
+      "title": "درباره دیجی‌کالا"
+    }
+  ],
+  "Digikalasupport": [
+    {
+      "id": 1,
+      "title": "پاسخ به پرسش‌های متداول"
+    },
+    {
+      "id": 2,
+      "title": "رویه‌های بازگرداندن کالا"
+    },
+    {
+      "id": 3,
+      "title": "شرایط استفاده"
+    },
+    {
+      "id": 4,
+      "title": "حریم خصوصی"
+    },
+    {
+      "id": 5,
+      "title": "گزارش باگ"
+    }
+  ],
+  "Digikalaguide": [
+    {
+      "id": 1,
+      "title": "نحوه ثبت سفارش"
+    },
+    {
+      "id": 2,
+      "title": "رویه ارسال سفارش"
+    },
+    {
+      "id": 3,
+      "title": "شیوه‌های پرداخت"
+    }
+  ],
+  "Digikalamedia": [
+    {
+      "id": 1,
+      "image": "./src/images/footer/instagram.svg"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/footer/twitter.svg"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/footer/linkdin.svg"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/footer/aparat.svg"
+    }
+  ],
+  "Downloaddigikala": [
+    {
+      "id": 1,
+      "image": "./src/images/footer/digikalafooterlogo.png",
+      "title": "دانلود اپلیکیشن دیجی‌کالا"
+    }
+  ],
+  "Downloaddigikalaleft": [
+    {
+      "id": 1,
+      "image": "./src/images/footer/bazar.svg"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/footer/myket.svg"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/footer/sibapp.svg"
+    }
+  ],
+  "Digikalanamad": [
+    {
+      "id": 1,
+      "image": "./src/images/footer/image-1.png"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/footer/image-2.png"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/footer/image-1.png"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/footer/image-2.png"
+    }
+  ],
+  "Digikalaend": [
+    {
+      "id": 1,
+      "image": "./src/images/footer/mag.svg"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/footer/digipay.svg"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/footer/digistyle.svg"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/footer/plus.svg"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/footer/digiclub.svg"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/footer/digikalajet.svg"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/footer/digikalamehr.svg"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/footer/diginext.svg"
+    }
+  ],
+  "Digikalaend2": [
+    {
+      "id": 1,
+      "image": "./src/images/footer/digiexprees.svg"
+    },
+    {
+      "id": 2,
+      "image": "./src/images/footer/gange.svg"
+    },
+    {
+      "id": 3,
+      "image": "./src/images/footer/digify.svg"
+    },
+    {
+      "id": 4,
+      "image": "./src/images/footer/smartech.svg"
+    },
+    {
+      "id": 5,
+      "image": "./src/images/footer/digibusiness.svg"
+    },
+    {
+      "id": 6,
+      "image": "./src/images/footer/digiservice.svg"
+    },
+    {
+      "id": 7,
+      "image": "./src/images/footer/miare.svg"
+    },
+    {
+      "id": 8,
+      "image": "./src/images/footer/vidomart.svg"
+    }
+  ]
+}

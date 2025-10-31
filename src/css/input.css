@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-Yekan: Yekan;
+  --breakpoint-mobile: 340px;
+  --breakpoint-desktop: 1200px;
+}
+
+@font-face {
+  font-family: Yekan;
+  src: url(../fonts/yekan/IRANYekanWeb-Medium.eot);
+  src: url(../fonts/yekan/IRANYekanWeb-Medium.ttf);
+  src: url(../fonts/yekan/IRANYekanWeb-Medium.woff);
+  src: url(../fonts/yekan/IRANYekanWeb-Medium.woff2);
+  src: url(../fonts/yekan/IRANYekanWeb.eot);
+  src: url(../fonts/yekan/IRANYekanWeb.ttf);
+  src: url(../fonts/yekan/IRANYekanWeb.woff);
+  src: url(../fonts/yekan/IRANYekanWeb.woff2);
+}
